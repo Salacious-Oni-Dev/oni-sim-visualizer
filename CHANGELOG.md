@@ -3,6 +3,11 @@
 Notable changes to this repository, newest first. All SDK repositories share one version
 number per release; see [Compatibility](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/blob/main/guides/compatibility.md).
 
+## 0.1.0-beta.1
+
+- `GOLDENS.txt` is recorded against Beta 1's simulation library. Its offline element attribute
+  table changed, so the pinned value for it moves; the viewer itself is unchanged.
+
 ## 0.1.0-alpha.2 (2026-10-12)
 
 *Oxygen Not Included: now with actual reasons for the oxygen to be not included.*

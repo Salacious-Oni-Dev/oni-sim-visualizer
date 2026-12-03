@@ -9,8 +9,8 @@
 # test was stamped with -- NOT the md5 of the DLL, which moves on every rebuild of
 # unchanged source and so skipped these arms permanently.
 #
-# recorded 2026-10-12T03:52:16Z
-input.sim.src tree:509e1d35481fd1799dab0e9559da7c3a095049cd
+# recorded 2026-11-24T00:27:49Z
+input.sim.src tree:0a9b8a014c3066c24d38725b1b18c4651c09fa07
 input.corpus.md5 5126828403a4ac1390b1785683a0baac
 owned.help 605c6a00029ae4034b15c4cf12470404
 owned.uisample 42262ff2dad135dd50375e01e8e87eb7
@@ -22,6 +22,6 @@ pinned.mass 299626219.653197 kg
 pinned.stats 51e5e57ede879d914970d05c6210051d
 pinned.elements d816a72251946ecf91592c01f5251c1a
 pinned.extlist d5f1b9b2898da6d7317f0d0ca15a55db
-pinned.extattrs 0771cc053d25737caeb14eaba849b795
+pinned.extattrs d0aba9eeda8cdd5e9fb6d8555014394a
 pinned.attrview bc8a0a378ad682e04f586089a7895161
 pinned.uisample a8c8c758ceecfbfb74f37304f4e61e9b

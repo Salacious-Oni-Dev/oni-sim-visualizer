@@ -30,7 +30,16 @@ the replacement simulation library needs `OniFramework` together with `OniFramew
 it is built on; a mod that does not needs only `OniFramework.Library` 1.3 or later, and runs on the
 game's own `SimDLL.dll`.
 
-## Alpha 2 (current release)
+## Beta 1 (current release)
+
+Beta 1 (`0.1.0-beta.1`) accompanies the SDK targeting U60, build 764025, Spaced Out.
+`GOLDENS.txt` is recorded against the Beta 1 simulation library, including its changed offline
+element attribute table. The viewer itself is unchanged.
+
+[Changelog](CHANGELOG.md) ·
+[Release notes](https://github.com/Salacious-Oni-Dev/oni-sim-visualizer/releases/tag/v0.1.0-beta.1)
+
+## Alpha 2
 
 Alpha 2 (`0.1.0-alpha.2`) moves the window to Qt 6.8.3: docks, menus, a Qt start screen and F1
 reference, text drawn at screen resolution, and playing at the simulation's own speed. The
